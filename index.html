@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071a38">
+  <title>NEXORA OS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="wallpaper"></div>
+
+  <header class="status-bar">
+    <span id="statusTime">9:41</span>
+    <span class="status-icons">◈  Wi-Fi  ▰</span>
+  </header>
+
+  <main class="home">
+    <section class="welcome">
+      <div class="eyebrow">NEXORA OS <span class="version">1.0</span></div>
+      <h1 id="greeting">Good day.</h1>
+      <p id="fullDate">Your world, connected.</p>
+    </section>
+
+    <section class="widget-row">
+      <div class="glass clock-widget">
+        <div class="widget-label">LOCAL TIME</div>
+        <div id="bigClock" class="big-clock">09:41</div>
+        <div id="clockDate" class="muted">Loading date...</div>
+      </div>
+      <div class="glass weather-widget">
+        <div class="widget-label">NEXORA SPACE</div>
+        <div class="weather-symbol">✦</div>
+        <strong>Make today count</strong>
+        <span class="muted">Your digital world</span>
+      </div>
+    </section>
+
+    <button class="search glass" id="searchButton">
+      <span>⌕</span>
+      <span>Search apps and tools</span>
+      <kbd>⌘ K</kbd>
+    </button>
+
+    <section class="apps-section">
+      <div class="section-heading">
+        <h2>Quick access</h2>
+        <button class="text-button" id="allAppsButton">All apps ↗</button>
+      </div>
+      <div class="app-grid" id="appGrid">
+        <button class="app" data-app="Files"><span class="app-icon blue">▤</span><span>Files</span></button>
+        <button class="app" data-app="Notes"><span class="app-icon violet">✎</span><span>Notes</span></button>
+        <button class="app" data-app="NEXORA AI"><span class="app-icon cyan">✧</span><span>NEXORA AI</span></button>
+        <button class="app" data-app="Browser"><span class="app-icon sky">◎</span><span>Browser</span></button>
+        <button class="app" data-app="Gallery"><span class="app-icon pink">▧</span><span>Gallery</span></button>
+        <button class="app" data-app="Calendar"><span class="app-icon orange">▦</span><span>Calendar</span></button>
+        <button class="app" data-app="Handwriting"><span class="app-icon gold">✍</span><span>Handwriting</span></button>
+        <button class="app" data-app="Settings"><span class="app-icon slate">⚙</span><span>Settings</span></button>
+      </div>
+    </section>
+
+    <section class="glass suggestion">
+      <div class="suggestion-icon">✦</div>
+      <div>
+        <strong>Your space. Your rules.</strong>
+        <p>Explore tools, organise your work and customise NEXORA.</p>
+      </div>
+      <span class="suggestion-arrow">›</span>
+    </section>
+  </main>
+
+  <nav class="dock glass">
+    <button class="dock-app" data-app="Phone" aria-label="Phone">☎</button>
+    <button class="dock-app" data-app="Messages" aria-label="Messages">▤</button>
+    <button class="dock-app" data-app="Browser" aria-label="Browser">◎</button>
+    <button class="dock-app" data-app="Camera" aria-label="Camera">▣</button>
+    <span class="dock-divider"></span>
+    <button class="start-button" id="startButton" aria-label="Open Start menu">✦</button>
+  </nav>
+
+  <section class="panel glass" id="startPanel" aria-label="Start menu">
+    <div class="panel-top">
+      <div><strong>NEXORA</strong><p>Your apps and tools</p></div>
+      <button class="close-button" data-close="startPanel">×</button>
+    </div>
+    <div class="panel-search" id="panelSearch">⌕ <span>Find an app</span></div>
+    <div class="start-grid">
+      <button data-app="Files">▤<span>Files</span></button>
+      <button data-app="Notes">✎<span>Notes</span></button>
+      <button data-app="NEXORA AI">✧<span>AI</span></button>
+      <button data-app="Settings">⚙<span>Settings</span></button>
+      <button data-app="Handwriting">✍<span>Write</span></button>
+      <button data-app="Font Studio">Aa<span>Fonts</span></button>
+    </div>
+    <div class="panel-bottom">
+      <span>Personal workspace</span>
+      <span>Version 1.0</span>
+    </div>
+  </section>
+
+  <section class="panel glass quick-panel" id="quickPanel" aria-label="Quick settings">
+    <div class="panel-top">
+      <div><strong>Control Centre</strong><p>Quick access settings</p></div>
+      <button class="close-button" data-close="quickPanel">×</button>
+    </div>
+    <div class="quick-grid">
+      <button class="quick-tile active" data-toggle>◈<span>Wi-Fi</span></button>
+      <button class="quick-tile active" data-toggle>ᛒ<span>Bluetooth</span></button>
+      <button class="quick-tile" data-toggle>☾<span>Do not disturb</span></button>
+      <button class="quick-tile" data-toggle>▰<span>Battery saver</span></button>
+      <button class="quick-tile" data-toggle>◐<span>Dark mode</span></button>
+      <button class="quick-tile" data-toggle>⟳<span>Auto rotate</span></button>
+    </div>
+    <div class="brightness">
+      <label for="brightness">Display brightness</label>
+      <input id="brightness" type="range" min="50" max="120" value="100">
+    </div>
+    <p class="panel-note">These are NEXORA interface controls. They do not change your phone's system Wi-Fi or Bluetooth settings.</p>
+  </section>
+
+  <section class="app-window glass" id="appWindow">
+    <div class="window-header">
+      <strong id="windowTitle">App</strong>
+      <button class="close-button" id="closeApp">×</button>
+    </div>
+    <div class="window-content" id="windowContent"></div>
+  </section>
+
+  <section class="search-overlay glass" id="searchOverlay">
+    <div class="window-header">
+      <strong>Search NEXORA</strong>
+      <button class="close-button" id="closeSearch">×</button>
+    </div>
+    <input id="appSearch" type="search" placeholder="Type an app name...">
+    <div id="searchResults"></div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+  <button class="quick-trigger" id="quickButton" aria-label="Open Control Centre">☷</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
